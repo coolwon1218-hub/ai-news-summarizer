@@ -1,5 +1,5 @@
 {
- "last_sent_at": "2026-12-26T09:42:18.794468+01:00",
+ "last_sent_at": "2026-12-27T09:53:05.139648+01:00",
  "links": {
   "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/": "2026-12-22",
   "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/": "2026-12-24",
@@ -10,6 +10,7 @@
   "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/": "2026-12-22",
   "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/": "2026-12-22",
   "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/": "2026-12-25",
+  "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/": "2026-12-27",
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": "2026-12-22",
   "https://code.visualstudio.com/updates/v1_150": "2026-12-09",
   "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": "2026-12-23",
@@ -49,40 +50,16 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
   },
   {
-   "sent_on": "2026-12-23",
-   "text": "When a customer opens a beauty and personal care app, they type queries like \u201csomething for dry skin\u201d or \u201ca gift set for my sister.\u201d They expect to find the right product in seconds. For Nice One, meeting this expectation at scale meant replacing keyword search with AI-powered semantic search on Amazon Bedrock. Nice One is a leading beauty and personal care ecommerce platform in Saudi Arabia. Born in the cloud on AWS in 2017 with no legacy infrastructure to carry forward, it became one of the early ecommerce companies to list on the Saudi Exchange (Tadawul). Today the platform offers more than 20,000 products and serves more than one million daily visitors across the Kingdom and the wider Middle East and North Africa (MENA) region. Nice One also runs an AI-first culture, building on Amazon SageMaker , Amazon Personalize , Amazon OpenSearch Service , and Amazon Bedrock .",
-   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
-   "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/"
-  },
-  {
-   "sent_on": "2026-12-23",
-   "text": "Zuora\u2019s on-call engineers rely on an AI agent to help triage telemetry anomalies across thousands of customer tenants, so the agent\u2019s incident recall matters most. Zuora powered this agent with Claude Sonnet 4.5 in production. Zuora wanted to run the same agent on Qwen3.6-27B, an open-weight model, to fit its requirements for model customization. Getting there required improving the model for a multi-turn, tool-using agent without human-labeled data, against a live telemetry database that changed every minute. In this post, we show the three steps that Zuora took, starting with a replayable mock environment built from production traces. Next, we used Amazon Bedrock AgentCore , a platform to build, connect, and optimize agents at scale with any framework or model.",
-   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
-  },
-  {
-   "sent_on": "2026-12-23",
-   "text": "Earlier this year, we built a Copilot-powered analytics agent to retrieve data and make it easy for teams to self-serve their own data and insights. A curated context layer helped the agent, which we call Qubot, answer questions about GitHub\u2019s data warehouse more accurately and three times faster in our experiments. We cover this in depth in our first post about Qubot . But some of the most useful context lived outside the catalog. It was in the queries Hubbers wrote every day and in Qubot\u2019s own session logs, where the same errors and retries kept showing up. Searching months of history for every question would add too much time and cost. So we built two automated learning loops that run between requests. This is our first step toward a self-improving agent.",
-   "title": "What if your data analytics agent can learn in between requests?",
-   "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
-  },
-  {
    "sent_on": "2026-12-25",
    "text": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets you exclude internal hosts from the custom HTTP proxy. What's new Continue an inline chat in Copilot Chat Select Continue in Chat to move an active conversation from inline chat to Copilot Chat. Any changes you haven't accepted move with the conversation, and inline chat sessions stay in your chat history so you can revisit them later. Schedule and stop automations in preview You can use a cron trigger to schedule a task at specific times, and stop an active run from its run details. Start sessions from either side of a remote connection You can start a chat session directly in a connected remote environment if the remote host permits it.",
    "title": "Automations cron trigger and more in Copilot for JetBrains",
    "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
   },
   {
-   "sent_on": "2026-12-23",
-   "text": "An early assessment of Google DeepMind\u2019s built-in security oversight agent.",
-   "title": "Bringing real-time security oversight to AI agents",
-   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-  },
-  {
-   "sent_on": "2026-12-23",
-   "text": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "url": "https://openai.com/index/chatgpt-financial-services-updates"
+   "sent_on": "2026-12-27",
+   "text": "This update expands secret scanning's detection coverage: New detectors: Secret scanning now alerts you when it detects Anthropic OAuth tokens and client secrets, Baseten API keys, LogicMonitor SCIM tokens, and Stone Pagamentos Transactional PRD API keys in your repositories. Push protection by default: When push protection is enabled, it now blocks Anthropic OAuth tokens and client secrets by default. Secret scanning partner When a Baseten API key is found in a public repository, GitHub reports it to Baseten through the secret scanning partnership program so the key can be revoked or rotated. Provider Secret type Baseten baseten_api_key Detectors added Provider Secret type Anthropic anthropic_oauth_access_token Anthropic anthropic_oauth_client_secret Anthropic anthropic_oauth_refresh_token Baseten baseten_api_key LogicMonitor logicmonitor_scim_token STONE PAGAMENTOS S.A.",
+   "title": "Secret scanning adds Anthropic and Baseten detectors",
+   "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
   },
   {
    "sent_on": "2026-12-24",
@@ -101,12 +78,6 @@
    "text": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. \u2014 Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\" Tags: ai-ethics , anthropic , claude , generative-ai , ai , llms",
    "title": "Quoting Sholto Douglas, Anthropic",
    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
-  },
-  {
-   "sent_on": "2026-12-23",
-   "text": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-   "title": "Friend\u2019s AI pendant now does errands \u2014 for a whopping $999 a month",
-   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
   },
   {
    "sent_on": "2026-12-25",
@@ -155,18 +126,6 @@
    "text": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on cloning popular open-source software without source code appeared first on The Decoder .",
    "title": "Researchers test AI agents on cloning popular open-source software without source code",
    "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/"
-  },
-  {
-   "sent_on": "2026-12-23",
-   "text": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping \"results\" on mathematicians en masse without apparent care for how they land or what the results themselves even mean, leaving researchers struggling to figure everything out themselves. Now, exasperated mathemati \u2026 Read the full story at The Verge.",
-   "title": "Mathematicians challenge OpenAI to show its receipts",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
-  },
-  {
-   "sent_on": "2026-12-23",
-   "text": "Anthropic\u2019s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-   "title": "There\u2019s Good News and Bad News in Anthropic\u2019s New Open-Source Patch Report",
-   "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
   }
  ]
 }
