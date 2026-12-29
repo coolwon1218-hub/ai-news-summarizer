@@ -1,9 +1,11 @@
 {
- "last_sent_at": "2026-12-28T10:52:19.499506+01:00",
+ "last_sent_at": "2026-12-29T14:35:45.985495+01:00",
  "links": {
   "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/": "2026-12-22",
   "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/": "2026-12-24",
   "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/": "2026-12-23",
+  "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/": "2026-12-29",
+  "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/": "2026-12-29",
   "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/": "2026-12-23",
   "https://bfl.ai/blog/flux-3-1-video": "2026-12-09",
   "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/": "2026-12-23",
@@ -14,6 +16,7 @@
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": "2026-12-22",
   "https://code.visualstudio.com/updates/v1_150": "2026-12-09",
   "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": "2026-12-23",
+  "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/": "2026-12-29",
   "https://openai.com/index/chatgpt-financial-services-updates": "2026-12-23",
   "https://simonwillison.net/2026/Dec/21/artificial-analysis/": "2026-12-22",
   "https://simonwillison.net/2026/Dec/23/boris-cherny/": "2026-12-24",
@@ -41,6 +44,7 @@
   "https://www.reeldrop.io": "2026-12-09",
   "https://www.theverge.com/2026/12/9/22659434/openai-gpt-5-6-chatgpt-work": "2026-12-09",
   "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": "2026-12-23",
+  "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": "2026-12-29",
   "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis": "2026-12-09",
   "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": "2026-12-22",
   "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/": "2026-12-28",
@@ -48,16 +52,28 @@
  },
  "stories": [
   {
-   "sent_on": "2026-12-25",
-   "text": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets you exclude internal hosts from the custom HTTP proxy. What's new Continue an inline chat in Copilot Chat Select Continue in Chat to move an active conversation from inline chat to Copilot Chat. Any changes you haven't accepted move with the conversation, and inline chat sessions stay in your chat history so you can revisit them later. Schedule and stop automations in preview You can use a cron trigger to schedule a task at specific times, and stop an active run from its run details. Start sessions from either side of a remote connection You can start a chat session directly in a connected remote environment if the remote host permits it.",
-   "title": "Automations cron trigger and more in Copilot for JetBrains",
-   "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+   "sent_on": "2026-12-29",
+   "text": "This post is co-written with Dan DeLauro from WEX. When an AI agent opens a Jira ticket, searches a shared drive, or runs a Splunk query, a security team needs to know whose identity made that call and how it was proven. For a regulated financial technology company, a shared service account is not an acceptable answer. WEX is a global leader in intelligent payment solutions serving the mobility, corporate payments, and benefits industries. Today, nearly 6,500 team members, along with a growing number of AI agents, reach enterprise systems through one shared Model Context Protocol (MCP) service built on Amazon Bedrock AgentCore. AgentCore is a service to build, connect, and optimize agents at scale, with any framework or model.",
+   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
+  },
+  {
+   "sent_on": "2026-12-29",
+   "text": "With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models. Inference and session state stay on Amazon Bedrock, tool execution stays on compute you control, and your existing identity and permissions apply. Building an agent usually means writing and running the agent loop, establishing a safe place for it to run code, and maintaining storage for its sessions. BMA provides that loop as a managed offering, running OpenAI\u2019s Codex harness on Amazon Bedrock. In this post, we explain what an agent is and show how BMA works through one representative example: an invoice that initially arrives 15% over its approved purchase order. An agent checks it, then checks it again in the same session when the supplier later corrects it. Then, we walk you through starting your first agent and session .",
+   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
   },
   {
    "sent_on": "2026-12-27",
    "text": "This update expands secret scanning's detection coverage: New detectors: Secret scanning now alerts you when it detects Anthropic OAuth tokens and client secrets, Baseten API keys, LogicMonitor SCIM tokens, and Stone Pagamentos Transactional PRD API keys in your repositories. Push protection by default: When push protection is enabled, it now blocks Anthropic OAuth tokens and client secrets by default. Secret scanning partner When a Baseten API key is found in a public repository, GitHub reports it to Baseten through the secret scanning partnership program so the key can be revoked or rotated. Provider Secret type Baseten baseten_api_key Detectors added Provider Secret type Anthropic anthropic_oauth_access_token Anthropic anthropic_oauth_client_secret Anthropic anthropic_oauth_refresh_token Baseten baseten_api_key LogicMonitor logicmonitor_scim_token STONE PAGAMENTOS S.A.",
    "title": "Secret scanning adds Anthropic and Baseten detectors",
    "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+  },
+  {
+   "sent_on": "2026-12-29",
+   "text": "In June 2026, we open-sourced Astryx , a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community experiments, and diverse questions about how interfaces should be built. Community feedback has changed what we built. As 2026 comes to a close, we\u2019re grateful to everyone who has been a part of the Astryx community and contributed by reporting issues, improving documentation, and sharing ideas.\u200b We\u2019re looking back at what we learned together and sharing what we\u2019re excited to explore in 2027. As of December 15, 2026, the Astryx repository had attracted significant attention, reaching over 36K GitHub stars and over 2.8K forks .",
+   "title": "Astryx: Building a Design System With the Community",
+   "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/"
   },
   {
    "sent_on": "2026-12-26",
@@ -72,34 +88,16 @@
    "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
   },
   {
-   "sent_on": "2026-12-25",
-   "text": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-  },
-  {
    "sent_on": "2026-12-28",
    "text": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions. The article AI models think GPT-6.2 Astra is hilarious, humans don't appeared first on The Decoder .",
    "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
    "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/"
   },
   {
-   "sent_on": "2026-12-25",
-   "text": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds appeared first on The Decoder .",
-   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
-  },
-  {
    "sent_on": "2026-12-26",
    "text": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder .",
    "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
    "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/"
-  },
-  {
-   "sent_on": "2026-12-25",
-   "text": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The article Gemini Helium for cyber is Google's latest AI model for cyber defense appeared first on The Decoder .",
-   "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-   "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/"
   },
   {
    "sent_on": "2026-12-28",
@@ -118,6 +116,12 @@
    "text": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on cloning popular open-source software without source code appeared first on The Decoder .",
    "title": "Researchers test AI agents on cloning popular open-source software without source code",
    "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/"
+  },
+  {
+   "sent_on": "2026-12-29",
+   "text": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable , who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security software, and even user activity. In an updated Claude Support article , Anthropic said the module was a \"fraud prevention test\" that ran b \u2026 Read the full story at The Verge.",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
   },
   {
    "sent_on": "2026-12-28",
