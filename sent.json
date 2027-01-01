@@ -1,5 +1,5 @@
 {
- "last_sent_at": "2027-01-01T13:47:55.995997+01:00",
+ "last_sent_at": "2027-01-01T13:56:42.100680+01:00",
  "links": {
   "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/": "2026-12-22",
   "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/": "2027-01-01",
@@ -38,6 +38,8 @@
   "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": "2027-01-01",
   "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": "2026-12-28",
   "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/": "2027-01-01",
+  "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/": "2027-01-01",
+  "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/": "2027-01-01",
   "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/": "2026-12-24",
   "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/": "2026-12-22",
   "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/": "2026-12-25",
@@ -131,6 +133,18 @@
    "text": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Claude data leak involving fraud detection vendor Sift appeared first on The Decoder .",
    "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
    "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+  },
+  {
+   "sent_on": "2027-01-01",
+   "text": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says there's no point in democracies maintaining a lead in AI if they can't protect their models from theft. The article Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\" appeared first on The Decoder .",
+   "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+   "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
+  },
+  {
+   "sent_on": "2027-01-01",
+   "text": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. The article Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human appeared first on The Decoder .",
+   "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/"
   },
   {
    "sent_on": "2027-01-01",
