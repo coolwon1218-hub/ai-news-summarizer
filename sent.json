@@ -1,5 +1,5 @@
 {
- "last_sent_at": "2026-12-31T10:29:21.543651+01:00",
+ "last_sent_at": "2027-01-01T10:50:27.848834+01:00",
  "links": {
   "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/": "2026-12-22",
   "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/": "2026-12-31",
@@ -27,13 +27,16 @@
   "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/": "2026-12-28",
   "https://simonwillison.net/2026/Dec/30/helen-toner/": "2026-12-31",
   "https://simonwillison.net/2026/Dec/30/jarvis/": "2026-12-30",
+  "https://simonwillison.net/2026/Dec/31/grok-5-river-1/": "2027-01-01",
   "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/": "2026-12-09",
   "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/": "2026-12-09",
   "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/": "2026-12-09",
   "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/": "2026-12-09",
   "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/": "2026-12-23",
   "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/": "2026-12-25",
+  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": "2027-01-01",
   "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": "2026-12-28",
+  "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/": "2027-01-01",
   "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/": "2026-12-24",
   "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/": "2026-12-22",
   "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/": "2026-12-25",
@@ -41,11 +44,16 @@
   "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/": "2026-12-25",
   "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/": "2026-12-24",
   "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/": "2026-12-22",
+  "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/": "2027-01-01",
   "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/": "2026-12-28",
   "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/": "2026-12-26",
   "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/": "2026-12-26",
+  "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/": "2027-01-01",
   "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html": "2026-12-09",
+  "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html": "2027-01-01",
   "https://www.reeldrop.io": "2026-12-09",
+  "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy": "2027-01-01",
+  "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins": "2027-01-01",
   "https://www.theverge.com/2026/12/9/22659434/openai-gpt-5-6-chatgpt-work": "2026-12-09",
   "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": "2026-12-23",
   "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": "2026-12-29",
@@ -87,12 +95,6 @@
    "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/"
   },
   {
-   "sent_on": "2026-12-28",
-   "text": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I\u2019m writing will look silly to them. I\u2019m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it\u2019s Python, Rust or JavaScript, all of them will be affected.",
-   "title": "Endings and Beginnings",
-   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
-  },
-  {
    "sent_on": "2026-12-31",
    "text": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. \u2014 Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
    "title": "Quoting Helen Toner",
@@ -105,16 +107,52 @@
    "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
   },
   {
-   "sent_on": "2026-12-28",
-   "text": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions. The article AI models think GPT-6.2 Astra is hilarious, humans don't appeared first on The Decoder .",
-   "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-   "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/"
+   "sent_on": "2027-01-01",
+   "text": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days.",
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
   },
   {
-   "sent_on": "2026-12-28",
-   "text": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it. The article \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts appeared first on The Decoder .",
-   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-   "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/"
+   "sent_on": "2027-01-01",
+   "text": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+  },
+  {
+   "sent_on": "2027-01-01",
+   "text": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Claude data leak involving fraud detection vendor Sift appeared first on The Decoder .",
+   "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+   "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+  },
+  {
+   "sent_on": "2027-01-01",
+   "text": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic, the company now looks just as bad. The article OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs appeared first on The Decoder .",
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+  },
+  {
+   "sent_on": "2027-01-01",
+   "text": "Anthropic mathematician Levent Alp\u00f6ge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think. The article Frontier Radar #6: Thinking in the age of its technological reproducibility appeared first on The Decoder .",
+   "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+   "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/"
+  },
+  {
+   "sent_on": "2027-01-01",
+   "text": "Personal AI agents are making consumers' and workers' lives easier \u2014 even as AI experts raise red flags over privacy, errors and accountability.",
+   "title": "What to know before giving personal AI agents access to your data or money",
+   "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html"
+  },
+  {
+   "sent_on": "2027-01-01",
+   "text": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise. This is the consensus view from financial experts. But it may not be that simple. After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: \u201cA year ago, few forecasters had the strait of Hormuz closing in their scenarios.\u201d Continue reading...",
+   "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+   "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy"
+  },
+  {
+   "sent_on": "2027-01-01",
+   "text": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain\u2019s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said. MP Toby Perkins, the chair of a cross-party committee scrutinising the government\u2019s policy on hyperscale datacentres in England, urged the government not to allow them to be built without first designing careful safeguards. Continue reading...",
+   "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins"
   },
   {
    "sent_on": "2026-12-29",
@@ -127,12 +165,6 @@
    "text": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would \u2026 Read the full story at The Verge.",
    "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-  },
-  {
-   "sent_on": "2026-12-28",
-   "text": "After I used Anthropic\u2019s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-   "title": "It\u2019s Official. I\u2019m a Widget Guy Now",
-   "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/"
   }
  ]
 }
