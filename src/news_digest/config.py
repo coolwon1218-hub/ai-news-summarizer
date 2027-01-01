@@ -33,7 +33,7 @@ class Settings:
             openrouter_api_key=environment.get("OPENROUTER_API_KEY", ""),
             telegram_token=environment.get("TG_TOKEN", ""),
             telegram_chat_id=environment.get("TG_CHAT_ID", ""),
-            language=environment.get("DIGEST_LANG") or "English",
+            language=environment.get("DIGEST_LANG") or "Korean",
             is_manual_run=environment.get("GITHUB_EVENT_NAME") == "workflow_dispatch",
         )
 
