@@ -1,5 +1,5 @@
 {
- "last_sent_at": "2027-01-01T13:59:33.303764+01:00",
+ "last_sent_at": "2027-01-02T06:55:17.597266+01:00",
  "links": {
   "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/": "2026-12-22",
   "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/": "2027-01-01",
@@ -30,6 +30,7 @@
   "https://simonwillison.net/2026/Dec/30/helen-toner/": "2026-12-31",
   "https://simonwillison.net/2026/Dec/30/jarvis/": "2026-12-30",
   "https://simonwillison.net/2026/Dec/31/grok-5-river-1/": "2027-01-01",
+  "https://simonwillison.net/2027/Jan/1/2026-in-llms/": "2027-01-02",
   "https://spectrum.ieee.org/weird-times-in-tech": "2027-01-01",
   "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/": "2026-12-09",
   "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/": "2026-12-09",
@@ -48,6 +49,7 @@
   "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/": "2027-01-01",
   "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/": "2026-12-25",
   "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": "2026-12-26",
+  "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/": "2027-01-02",
   "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/": "2026-12-25",
   "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/": "2026-12-24",
   "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/": "2026-12-22",
@@ -95,28 +97,10 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/"
   },
   {
-   "sent_on": "2026-12-29",
-   "text": "This post is co-written with Dan DeLauro from WEX. When an AI agent opens a Jira ticket, searches a shared drive, or runs a Splunk query, a security team needs to know whose identity made that call and how it was proven. For a regulated financial technology company, a shared service account is not an acceptable answer. WEX is a global leader in intelligent payment solutions serving the mobility, corporate payments, and benefits industries. Today, nearly 6,500 team members, along with a growing number of AI agents, reach enterprise systems through one shared Model Context Protocol (MCP) service built on Amazon Bedrock AgentCore. AgentCore is a service to build, connect, and optimize agents at scale, with any framework or model.",
-   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-   "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
-  },
-  {
-   "sent_on": "2026-12-29",
-   "text": "With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models. Inference and session state stay on Amazon Bedrock, tool execution stays on compute you control, and your existing identity and permissions apply. Building an agent usually means writing and running the agent loop, establishing a safe place for it to run code, and maintaining storage for its sessions. BMA provides that loop as a managed offering, running OpenAI\u2019s Codex harness on Amazon Bedrock. In this post, we explain what an agent is and show how BMA works through one representative example: an invoice that initially arrives 15% over its approved purchase order. An agent checks it, then checks it again in the same session when the supplier later corrects it. Then, we walk you through starting your first agent and session .",
-   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
-  },
-  {
    "sent_on": "2027-01-01",
    "text": "When enterprises migrate to AWS, their block storage volumes typically arrive at the size they were provisioned on-premises. On-premises, teams size a volume for the capacity a workload will need over its full lifecycle and provision that up front. Much of that capacity then sits empty while waiting for growth. For example, a volume provisioned at 1,000 GiB might hold only 300 GiB of data. On-premises, the array is already paid for, so unused capacity costs nothing extra. On AWS, most Amazon Elastic Block Store (Amazon EBS) volume types, including gp3 and io2, bill on provisioned capacity. If you migrate that on-premises volume as it is, you pay for all 1,000 GiB every month, even though only 300 GiB holds data. Across hundreds or thousands of volumes, that adds up to a large, avoidable cost. AWS addresses this in two ways.",
    "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
    "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/"
-  },
-  {
-   "sent_on": "2026-12-29",
-   "text": "In June 2026, we open-sourced Astryx , a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community experiments, and diverse questions about how interfaces should be built. Community feedback has changed what we built. As 2026 comes to a close, we\u2019re grateful to everyone who has been a part of the Astryx community and contributed by reporting issues, improving documentation, and sharing ideas.\u200b We\u2019re looking back at what we learned together and sharing what we\u2019re excited to explore in 2027. As of December 15, 2026, the Astryx repository had attracted significant attention, reaching over 36K GitHub stars and over 2.8K forks .",
-   "title": "Astryx: Building a Design System With the Community",
-   "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/"
   },
   {
    "sent_on": "2026-12-31",
@@ -135,6 +119,12 @@
    "text": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days.",
    "title": "Grok 5 and River-1-Base",
    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+  },
+  {
+   "sent_on": "2027-01-02",
+   "text": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for previous editions.",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
   },
   {
    "sent_on": "2027-01-01",
@@ -177,6 +167,12 @@
    "text": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the use of generative AI in science. The article Claude made a biology problem more complicated than it needed to be, critics say appeared first on The Decoder .",
    "title": "Claude made a biology problem more complicated than it needed to be, critics say",
    "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/"
+  },
+  {
+   "sent_on": "2027-01-02",
+   "text": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training appeared first on The Decoder .",
+   "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+   "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
   },
   {
    "sent_on": "2027-01-01",
@@ -225,12 +221,6 @@
    "text": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain\u2019s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said. MP Toby Perkins, the chair of a cross-party committee scrutinising the government\u2019s policy on hyperscale datacentres in England, urged the government not to allow them to be built without first designing careful safeguards. Continue reading...",
    "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
    "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins"
-  },
-  {
-   "sent_on": "2026-12-29",
-   "text": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable , who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security software, and even user activity. In an updated Claude Support article , Anthropic said the module was a \"fraud prevention test\" that ran b \u2026 Read the full story at The Verge.",
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
   },
   {
    "sent_on": "2027-01-01",
